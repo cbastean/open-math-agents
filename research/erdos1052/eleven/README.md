@@ -4,6 +4,8 @@ Write $m=v_2(n)$ and $e=v_{11}(n)$. In this branch of Erdős 1052, 11 is the onl
 
 [PairedSeeds.lean](PairedSeeds.lean) proves that $(2^m+1)/5$ and $(1+11^e)/122$ each have a prime divisor at least 43,999. The two primes are distinct and each occurs exactly once in $n$. The proof combines a classification of small primes with the unitary-perfect balance identity. AlfredMelson’s 47-prime table leaves two extra candidates, 3373 and 1693. Either would require a second supplier for 7. [Small-prime classification](SeedGap.lean) · [Balance argument](TwoSeeds.lean) · [Original table and supplier theorem](https://github.com/lefttosolve2/open-math-agents/pull/42452)
 
+More generally, write $\tau(s)$ for the number of positive divisors of $s$. At least $\tau(m/2)+\tau(e/2)-2$ distinct primes at least 43,999 divide $n$ exactly once. Each cyclotomic factor beyond the two basic factors supplies one such prime. A collision would give a square divisor in the unitary-perfect balance identity. [Counting theorem](LayerCount.lean) · [Cyclotomic factorization](CyclotomicSeeds.lean)
+
 A supplier for $c$ means a prime $p$ occurring exactly once in $n$ for which $c$ divides $p+1$. The theorem proves that 241 and 967 each have a supplier and gives the following necessary restrictions. [Supplier theorem](PortableDonors.lean)
 
 | Supplier | Candidates below the cutoff | Cutoff |
