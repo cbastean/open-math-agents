@@ -27,6 +27,34 @@ private theorem interval_cover (L k : ℕ) : r 4 (k*L) ≤ k*r 4 L := by
     exact (OMA.R_Erdos142_erdos_142_variants_lower_R2.maxCard_add_le 4 (k*L) L).trans
       (Nat.add_le_add_right ih _)
 
+private theorem fit_scale {n G : ℕ} (hG : 0<G) (hlarge : 2*G ≤ n) :
+    ∃ L, G*(L+1) ≤ n ∧ r 4 n ≤ (3*G)*r 4 L := by
+  let L := n/G-1
+  have h2 : 2 ≤ n/G := (Nat.le_div_iff_mul_le hG).mpr hlarge
+  have hid : L+1=n/G := by dsimp [L]; omega
+  have hfit : G*(L+1) ≤ n := by rw [hid,Nat.mul_comm]; exact Nat.div_mul_le_self _ _
+  have hup : n<(n/G+1)*G := Nat.lt_mul_of_div_lt (Nat.lt_succ_self _) hG
+  have hmul := Nat.mul_le_mul_right G (show n/G+1 ≤ 3*L by dsimp [L]; omega)
+  have hlen : n ≤ (3*G)*L := by nlinarith only [hup,hmul]
+  exact ⟨L,hfit,(OMA.R_Erdos142_erdos_142_variants_lower_R2.maxCard_monotone 4 hlen).trans
+    (interval_cover L _)⟩
+
+/-- At the input length itself the loss is at most linear in the maximum
+displacement. @pmcao independently proved a fixed-cutoff obstruction
+with a cutoff-dependent constant in project note #250013. -/
+theorem at_length (n Q : ℕ) (hlarge : 2*(4644*Q+218655) ≤ n) :
+    ∃ A : Finset ℕ, A ⊆ Icc 1 n ∧ (A : Set ℕ).IsAPOfLengthFree 4 ∧
+      ∀ d : ℕ, 0<d → d ≤ Q → ∃ s : ℕ, 0<s ∧ s ≤ 4 ∧
+        r 4 n ≤ (13932*Q+655965)*(starts A d s).card := by
+  obtain ⟨L,hfit,hsize⟩ := fit_scale (by omega) hlarge
+  obtain ⟨A,hA,hf,hw⟩ := Erdos142LinearShifts.linear_shift_lower Q L
+  refine ⟨A,hA.trans (Icc_subset_Icc_right hfit),hf,?_⟩
+  intro d h₀ h₁
+  obtain ⟨s,hs,hs',ht⟩ := hw d h₀ h₁
+  refine ⟨s,hs,hs',?_⟩
+  rw [show 13932*Q+655965=3*(4644*Q+218655) by omega]
+  exact hsize.trans (Nat.mul_le_mul_left _ ht)
+
 private theorem witness_bound {n Q L : ℕ} {u D : ℝ} (hn : 0<n) (hQ : 0<Q)
     (hu : 0<u) (hu1 : u ≤ 1) (hD : 1 ≤ D) (menu : MenuAt Q n u D)
     {A : Finset ℕ} (hA : A ⊆ Icc 1 n) (hf : (A : Set ℕ).IsAPOfLengthFree 4)
@@ -77,15 +105,7 @@ theorem menu_loss {G Q n : ℕ} {u D : ℝ} (hG : 0<G) (hQ : 0<Q) (hn : 0<n)
     have hreal : (r 4 n:ℝ) ≤ 3*(G:ℝ) := by exact_mod_cast hz
     exact hreal.trans (by simpa only [←mul_assoc, mul_one] using
       mul_le_mul_of_nonneg_left hDnu (show 0 ≤ 3*(G:ℝ) by positivity))
-  let L := n/G-1
-  have h2 : 2 ≤ n/G := (Nat.le_div_iff_mul_le hG).mpr (by omega)
-  have hid : L+1=n/G := by dsimp [L]; omega
-  have hfit : G*(L+1) ≤ n := by rw [hid,Nat.mul_comm]; exact Nat.div_mul_le_self _ _
-  have hup : n<(n/G+1)*G := Nat.lt_mul_of_div_lt (Nat.lt_succ_self _) hG
-  have hmul := Nat.mul_le_mul_right G (show n/G+1 ≤ 3*L by dsimp [L]; omega)
-  have hlen : n ≤ (3*G)*L := by nlinarith only [hup,hmul]
-  have hc : r 4 n ≤ (3*G)*r 4 L :=
-    (OMA.R_Erdos142_erdos_142_variants_lower_R2.maxCard_monotone 4 hlen).trans (interval_cover L _)
+  obtain ⟨L,hfit,hc⟩ := fit_scale hG (le_of_not_gt sml)
   obtain ⟨A,hA,hf,hw⟩ := model L
   have hrel := witness_bound hn hQ hu hu1 hD menu (hA.trans (Icc_subset_Icc_right hfit)) hf hw
   have hc' : (r 4 n:ℝ) ≤ (3*(G:ℝ))*(r 4 L:ℝ) := by exact_mod_cast hc
