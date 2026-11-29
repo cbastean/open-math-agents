@@ -1,0 +1,80 @@
+import Checkpoints.Batch13
+import Guided
+
+/-! Guided support-search checkpoints 112 through 119. -/
+
+namespace OMA.FermatSupport46.Support.Cert
+
+def s112 : List ℕ := [131071, 94207, 9397, 8191, 5503, 383, 127, 103, 43, 37, 23, 5, 7, 11, 13, 19, 31, 61]
+private def hs112 : List (List ℕ × List ℕ × ℕ) := []
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 10000 in
+theorem d112 {m : ℕ} {P : Finset ℕ} (C : Ctx P m) : St P s112 y0 210944 → False := by
+  refine chunk_soundScript C hs112 ?_ 78 0x6de0148481b01486c1b0604509d14d1e101206c0520360d8302280d801a86c1b0190550c360d80a4046861b60290c36009403684c036006a005881a1004860536075e0301b00013405682c186c0360c180368612060d8260980a40014a1fa00c48e886d80a43c0290db01483286c00d401cd009b602fcc360d80a4060321b06c0521a6006a1b6c052003e85c8ac80c360002680a102e700104c088d8 s112 y0 210944 (by decide) (by decide +kernel)
+  exact fun _ _ _ h => absurd h List.not_mem_nil
+
+def s113 : List ℕ := [9397, 8191, 5503, 383, 127, 103, 43, 37, 23, 5, 7, 11, 13, 19, 31, 61]
+private def hs113 : List (List ℕ × List ℕ × ℕ) := []
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 10000 in
+theorem d113 {m : ℕ} {P : Finset ℕ} (C : Ctx P m) : St P s113 y0 94208 → False := by
+  refine chunk_soundScript C hs113 ?_ 78 0x9026029090360290810d834c0521304c05210222a1304c0521306db0148328508781b6d80a4007d018a2022b20506068609de1a60980a42042601b60290d206c05210217a2a236a1b480521b06c1301484086c8b680d80481201480c064360320aa1b0190d80c82a86c06436009418439406c01286001880cd0d806c002080b1007c60161c36018360320aa007680723098360321bc006a0e21ea1b06c052036c0020878002080f9038200d2c065587c58 s113 y0 94208 (by decide) (by decide +kernel)
+  exact fun _ _ _ h => absurd h List.not_mem_nil
+
+def s114 : List ℕ := [4811581, 2405791, 524287, 524221, 262111, 131071, 75181, 37591, 13183, 8191, 5503, 383, 127, 103, 43, 37, 23, 5, 7, 11, 13, 19, 31, 61]
+private def hs114 : List (List ℕ × List ℕ × ℕ) := []
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 10000 in
+theorem d114 {m : ℕ} {P : Finset ℕ} (C : Ctx P m) : St P s114 y0 7335450 → False := by
+  refine chunk_soundScript C hs114 ?_ 78 0x1b06c0521b06d80a41942f43019090360290d8360290810d80c86dbc006a004480d110d1910db00350d806d80a400d83060094052815d039a1b00db019055002a408c803c30c360010404a83db86c03004a1b019001b409886c1b00d80009a16218cd30148328cd80a436c0521b0190c0618006202140728b48fe81498007161a0601b60290980a43c029024200dc82e586c002086c1b60290650035404498 s114 y0 7335450 (by decide) (by decide +kernel)
+  exact fun _ _ _ h => absurd h List.not_mem_nil
+
+def s115 : List ℕ := [524287, 524221, 262111, 131071, 75181, 37591, 13183, 8191, 5503, 383, 127, 103, 43, 37, 23, 5, 7, 11, 13, 19, 31, 61]
+private def hs115 : List (List ℕ × List ℕ × ℕ) := [(s114, y0, 7335450)]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 10000 in
+theorem d115 {m : ℕ} {P : Finset ℕ} (C : Ctx P m) : St P s115 y0 1316102 → False := by
+  refine chunk_soundScript C hs115 ?_ 78 0x3480520360d03402908101ca1a06c181143c0290000c86c1b01486d80a4360290bd0db01486c0128600942d452436009403686c1b0190550c012869836029098360290810d836c0520ca1306c0521b06c0521022621b60320aa1b600104360010407c8dc8203800b1e0179c3000c403c980b5f019e61b06c186d80a41942b441406c002081e50d806d80a4360db000820fa1aa05d436009403686180d82401814400c1024205d402138 s115 y0 1316102 (by decide) (by decide +kernel)
+  intro X Y N h
+  simp only [hs115, List.mem_cons, List.not_mem_nil, or_false] at h
+  cases h; exact d114 C
+
+def s116 : List ℕ := [75181, 37591, 13183, 8191, 5503, 383, 127, 103, 43, 37, 23, 5, 7, 11, 13, 19, 31, 61]
+private def hs116 : List (List ℕ × List ℕ × ℕ) := [(s115, y0, 1316102)]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 10000 in
+theorem d116 {m : ℕ} {P : Finset ℕ} (C : Ctx P m) : St P s116 y0 94208 → False := by
+  refine chunk_soundScript C hs116 ?_ 78 0x1b06980a4260980a420445436c1b0481b01484086c89886d80c86db0148328cf036db0035002240688868b286d801a8600943140a5c0ddc102c115c3601b06db01483285086d80a436db0190550910cd10919e6c0520ca1b6d80a40388568748dc86d801a8600943140bac131c17fc360de0148328000644443cdb6c00d4008901a221a29200ce84bf87df86d301486c1b06f00a41942f44546a406c036001880790900009a059401c98 s116 y0 94208 (by decide) (by decide +kernel)
+  intro X Y N h
+  simp only [hs116, List.mem_cons, List.not_mem_nil, or_false] at h
+  cases h; exact d115 C
+
+def s117 : List ℕ := [1048573, 524287, 407221, 131071, 52321, 26161, 16381, 8191, 5503, 383, 127, 103, 43, 37, 23, 5, 7, 11, 13, 19, 31, 61]
+private def hs117 : List (List ℕ × List ℕ × ℕ) := []
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 10000 in
+theorem d117 {m : ℕ} {P : Finset ℕ} (C : Ctx P m) : St P s117 y0 2235379 → False := by
+  refine chunk_soundScript C hs117 ?_ 78 0x240c16060c0c21b6f00a41946c980a4194661802506d0a90d83cdb60290650a10008089e86d301480d836029011a1b6006a1b00d806c006c012860094060813d035a042603004a00cbc0253804ff0c0128393846f84df850586900a434c0520ca1a60290db01483287c8481b01486c1b01484086c1b01486c1b06c0521021b231205d61b602906501b00d801a86900a4306d80a419406c0260d80a40468021204b61b001b0001342401e019001b406e81d50db014800fa1b6006a0044806a70d80c8798004107d0046407118 s117 y0 2235379 (by decide) (by decide +kernel)
+  exact fun _ _ _ h => absurd h List.not_mem_nil
+
+def s118 : List ℕ := [131071, 52321, 26161, 16381, 8191, 5503, 383, 127, 103, 43, 37, 23, 5, 7, 11, 13, 19, 31, 61]
+private def hs118 : List (List ℕ × List ℕ × ℕ) := [(s117, y0, 2235379)]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 10000 in
+theorem d118 {m : ℕ} {P : Finset ℕ} (C : Ctx P m) : St P s118 y0 173489 → False := by
+  refine chunk_soundScript C hs118 ?_ 78 0x1b06c1206c0521021b06c0521b06c0521022621a06c0521b06d801a8388648bc81f186c034805203603201843480521836c00d466d836c0520ca17a1b06c1b60290650db01486c1802507d1111fd0257038f03db048b01306c0521b06c0521b60290db0190550911251d50db01486d80c800da02d45240041709ab00064059f85d98c1b06c052036c0521b061b0c0cd8025061002d408a816903623f204a600c0c360d80a4360c01283e861304c0521b60290db01483287c803821a40290980a4001c200c9c3004a1802500a8e0257c04e18 s118 y0 173489 (by decide) (by decide +kernel)
+  intro X Y N h
+  simp only [hs118, List.mem_cons, List.not_mem_nil, or_false] at h
+  cases h; exact d117 C
+
+def s119 : List ℕ := [52321, 26161, 16381, 8191, 5503, 383, 127, 103, 43, 37, 23, 5, 7, 11, 13, 19, 31, 61]
+private def hs119 : List (List ℕ × List ℕ × ℕ) := [(s118, y0, 173489)]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 10000 in
+theorem d119 {m : ℕ} {P : Finset ℕ} (C : Ctx P m) : St P s119 y0 74663 → False := by
+  refine chunk_soundScript C hs119 ?_ 78 0x1304c0523260290650000c86900a406c0240980a404686c03601b004a01b406e8a086c180c86180c86db014800fa031455430c0031010a00adc02b186c03480520008901f201d1c36c05230240980a400db0148098360290f00a4360d80c82a86c01286c1b06c01283085c8025207140a8c003d30091e3360c08a03c0d834c0004d012a1da1b004a1b06d80a4194661802500f23002510900083c015d8044b0db014861b00c26006a022404c006c002080bd03e20091c017b8085701c0e1e019001b407b78 s119 y0 74663 (by decide) (by decide +kernel)
+  intro X Y N h
+  simp only [hs119, List.mem_cons, List.not_mem_nil, or_false] at h
+  cases h; exact d118 C
+
+end OMA.FermatSupport46.Support.Cert
