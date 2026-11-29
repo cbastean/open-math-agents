@@ -1,0 +1,694 @@
+{
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "planned_nodes": 441404,
+  "certificate_modules": 108,
+  "axioms": {
+    "SevenSegments.exhaustive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "base_imports": [
+    "Mathlib",
+    "Mathlib.Data.Nat.ModEq",
+    "Mathlib.Data.Nat.Prime.Basic",
+    "Mathlib.FieldTheory.Finite.Basic",
+    "Mathlib.Tactic"
+  ],
+  "build_order": [
+    {
+      "name": "OMAReductions.R_Erdos1052_erdos_1052_R1",
+      "file": "reductions/Erdos1052.erdos_1052.R1.lean",
+      "sha256_lf": "d32512613466869404a92c13482c3df7e30637e52f843218c38d5f8631c901d0",
+      "upstream": true
+    },
+    {
+      "name": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1",
+      "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.lean",
+      "sha256_lf": "7c7d824d3e16d1aabfba8378f1c9ad49c91321e5cdfcf2f92221226ff99aac9a",
+      "upstream": true
+    },
+    {
+      "name": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1",
+      "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean",
+      "sha256_lf": "6e641f7ea1c14b4936014ba3273024c044e5ba56d3abe0eff90f729e6b4518ef",
+      "upstream": true
+    },
+    {
+      "name": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1",
+      "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.lean",
+      "sha256_lf": "db938a8f01a743c26d9bce37f2dcc9348366e2a905f53cf64882f02231c98716",
+      "upstream": true
+    },
+    {
+      "name": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R1",
+      "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean",
+      "sha256_lf": "1818609375f252a5148721bdb6be1f83287c55608cf6b1655c866fd2db8cd60e",
+      "upstream": true
+    },
+    {
+      "name": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R1_H2_R1",
+      "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.lean",
+      "sha256_lf": "788afbea2810a04ac6f1ef1b0c1eb8aacb7dc22057310e6355422bcc942f7271",
+      "upstream": true
+    },
+    {
+      "name": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R1_H2_R1_H2_R1",
+      "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.lean",
+      "sha256_lf": "e046c87a08e50de30f589006683e58e21e5c0f06ddd72b0eb46e06231243ea51",
+      "upstream": true
+    },
+    {
+      "name": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R1_H2_R1_H2_R1_H3_R1",
+      "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.lean",
+      "sha256_lf": "5ec086b49cf25607ccbba71fe0d0ea2f27a2b7b42e3880b2f4c1b16b9f93823c",
+      "upstream": true
+    },
+    {
+      "name": "FrontierChecker",
+      "file": "FrontierChecker.lean",
+      "sha256_lf": "546620e3390d4306b43a685592a324f68f67e607485621e66710bc03d7e14ecc"
+    },
+    {
+      "name": "Transition",
+      "file": "Transition.lean",
+      "sha256_lf": "61d3b148f78ec7e7d015d2488279aef9fa8eee3fd4e65a0876d3bcd1a6fc518a"
+    },
+    {
+      "name": "Segments",
+      "file": "Segments.lean",
+      "sha256_lf": "59d11a5d7ed17a1ccf52cfd5c113faba594bb0d0e2012c8372988559f93e8a4c"
+    },
+    {
+      "name": "ShapeChecker",
+      "file": "ShapeChecker.lean",
+      "sha256_lf": "b43997e9863449cfb57402d8993cc2561830c9ed51866f956f64d5079658b7e0"
+    },
+    {
+      "name": "PrimeFilter",
+      "file": "PrimeFilter.lean",
+      "sha256_lf": "98a02fde1b95443cb3dd37a72f98fe5fccd27354e257f2cdd7d9d5da62869c82"
+    },
+    {
+      "name": "E7Gap",
+      "file": "E7Gap.lean",
+      "sha256_lf": "6f85f0f3c08eb7d30d20afdd61c0239bb5851261da1f3dad3d9fc6d3f13990ba"
+    },
+    {
+      "name": "E7Bridge",
+      "file": "E7Bridge.lean",
+      "sha256_lf": "014fd05cf8025691db4339d020a36cd2270f5aaa83a2eff45578bea864bc9e80"
+    },
+    {
+      "name": "ShapeActual",
+      "file": "ShapeActual.lean",
+      "sha256_lf": "3bea70cd03c625d2f4478081da848fa27a57c4434389b789b22d0de6557ffc4a"
+    },
+    {
+      "name": "ShapeRows",
+      "file": "ShapeRows.lean",
+      "sha256_lf": "58805369204a0898a6f92d883e30733959e035c5101fcbe9680793c6757b6eb4"
+    },
+    {
+      "name": "ListRows",
+      "file": "ListRows.lean",
+      "sha256_lf": "33aa33e2e7dc6527b7ea24520609d8ecdb10f423337ce29c45c75ff5c2a078c6"
+    },
+    {
+      "name": "ShapeWheel",
+      "file": "ShapeWheel.lean",
+      "sha256_lf": "e564a7b041ef93aef594cf241dc127536a5c6b55c04fa2d7669d4c8355f83c86"
+    },
+    {
+      "name": "DivisorFilter",
+      "file": "DivisorFilter.lean",
+      "sha256_lf": "d8253fe40a97271525469e7bf44ffa57c999227e71af25845ddaf543f159d18d"
+    },
+    {
+      "name": "ShapeCold",
+      "file": "ShapeCold.lean",
+      "sha256_lf": "1409c1e2438f8fe82e88cf10608221a800ad3cacac97b59c623c704e247c2c63"
+    },
+    {
+      "name": "HotList128",
+      "file": "HotList128.lean",
+      "sha256_lf": "dcf2e74fe6a72a04f421923877e761d2bd2e15fa3a1944d3773b07739107d485"
+    },
+    {
+      "name": "ProductionEnd",
+      "file": "ProductionEnd.lean",
+      "sha256_lf": "8fd658e5f31da04c084c4629fe473258ed06c4c5c0c5741b84958b2dc900b102"
+    },
+    {
+      "name": "HotMain0027",
+      "file": "HotMain0027.lean",
+      "sha256_lf": "43ee941d74978491d34494f0ade2effef9ffcab49ecee107f77fb03683f949c5"
+    },
+    {
+      "name": "HotMain0002",
+      "file": "HotMain0002.lean",
+      "sha256_lf": "c187354f031526769bf8960e5813e9a01fd030063fd798c3df1fe67d3faf9d5e"
+    },
+    {
+      "name": "HotMain0016",
+      "file": "HotMain0016.lean",
+      "sha256_lf": "c3a518eb9d25f8450d1dd965c09d10577d6ebb0416f4b6e7dacff7fa2cbeadbf"
+    },
+    {
+      "name": "HotMain0020",
+      "file": "HotMain0020.lean",
+      "sha256_lf": "eee41ae6874cb18e78c1169e6a8a88f71ba56c5a07e401e0d4420fd3e9fa815e"
+    },
+    {
+      "name": "HotMain0000",
+      "file": "HotMain0000.lean",
+      "sha256_lf": "a359a1a4333add79d78e9d9a0f5e47033d93b897c88dc4509fef93e58f527002"
+    },
+    {
+      "name": "HotMain0001",
+      "file": "HotMain0001.lean",
+      "sha256_lf": "9783b7ae236fdc2433f75d8e1fe141e95bc9f904d4773ad51c9a3824eba740dc"
+    },
+    {
+      "name": "HotMain0028",
+      "file": "HotMain0028.lean",
+      "sha256_lf": "8ea1322da3fceb1bd5e93ee1b718b8f96682af1b44ccf55b17206f9cf3d0d72c"
+    },
+    {
+      "name": "HotMain0003",
+      "file": "HotMain0003.lean",
+      "sha256_lf": "421186712648590fd4a4ea3aea564f3ad327ff57017463c4691ca4ba637d6535"
+    },
+    {
+      "name": "HotMain0004",
+      "file": "HotMain0004.lean",
+      "sha256_lf": "e3f6684531138b27e9ceabeb0e56fcff89076aca187430b51126a32ddb648e3f"
+    },
+    {
+      "name": "HotMain0029",
+      "file": "HotMain0029.lean",
+      "sha256_lf": "9f3d127de9a07d1c026b8e62ba091bc66b717e2174505d5e0b8ae65167d50966"
+    },
+    {
+      "name": "HotMain0044",
+      "file": "HotMain0044.lean",
+      "sha256_lf": "6af50daefd199ebeaec402305ac4d9d7358dbab6882df8b867931cef7ed66f26"
+    },
+    {
+      "name": "HotMain0005",
+      "file": "HotMain0005.lean",
+      "sha256_lf": "515b3202f4b156d30d2313bd78504036ff08f5e1079345897e9da31bbe200f85"
+    },
+    {
+      "name": "HotMain0030",
+      "file": "HotMain0030.lean",
+      "sha256_lf": "507a37fa0cb575b13f28d83341622343570eef37a7174644e452e9f77369db5d"
+    },
+    {
+      "name": "HotMain0045",
+      "file": "HotMain0045.lean",
+      "sha256_lf": "2bd1b8edc1a116108985b3c6721baed35d19861a5068e7dec976381181117ad0"
+    },
+    {
+      "name": "HotMain0006",
+      "file": "HotMain0006.lean",
+      "sha256_lf": "bec9893cb837e59ac7b477e75377677bffef7c8ae0a57777b61faf118cbb73e4"
+    },
+    {
+      "name": "HotMain0007",
+      "file": "HotMain0007.lean",
+      "sha256_lf": "0e0e18497187d69076175063f48caec5aa27840f60ea5bce4e22db767d71510c"
+    },
+    {
+      "name": "HotMain0031",
+      "file": "HotMain0031.lean",
+      "sha256_lf": "250879096571e5a2963ac98d3bd74329c6ec595fea2c24588240f7bcb31d9ebb"
+    },
+    {
+      "name": "HotMain0008",
+      "file": "HotMain0008.lean",
+      "sha256_lf": "23132e2dde738a8c3433f1af4ab5439db566a66a03c3a82394c80e7fa2452a9f"
+    },
+    {
+      "name": "HotMain0032",
+      "file": "HotMain0032.lean",
+      "sha256_lf": "897f43d66bb41509255d608f51e6bf70696696363838e126ad4e0c149cd71b3f"
+    },
+    {
+      "name": "HotMain0046",
+      "file": "HotMain0046.lean",
+      "sha256_lf": "07b23d3fbe26a57709e956e6370a38acdefa794ce06f9356e936470dc8d9a9c4"
+    },
+    {
+      "name": "HotMain0015",
+      "file": "HotMain0015.lean",
+      "sha256_lf": "8f272e9b8d2e9abf984776a7c83416b44860cdfd8fa22e99460385883ffdcc6f"
+    },
+    {
+      "name": "HotMain0017",
+      "file": "HotMain0017.lean",
+      "sha256_lf": "ad55decdb252fe3465bcd02ea2080ae67d82ab3c52297927020c5f36b6d21735"
+    },
+    {
+      "name": "HotMain0018",
+      "file": "HotMain0018.lean",
+      "sha256_lf": "ae0dfae278cc93aa2a2365344525cb170f1c6cd0170c021035f35943cc94471b"
+    },
+    {
+      "name": "HotMain0014",
+      "file": "HotMain0014.lean",
+      "sha256_lf": "521bd4221d2ee31c8d76ff88fe4faeba376ed7d035278a48f74d97919f6486a5"
+    },
+    {
+      "name": "HotMain0036",
+      "file": "HotMain0036.lean",
+      "sha256_lf": "5aa130dc914e13b0b6f3a2db2d6540a3caa9bdde43f098e59cacc8118ec1c3ec"
+    },
+    {
+      "name": "HotMain0019",
+      "file": "HotMain0019.lean",
+      "sha256_lf": "4a53e76c30e537e2b6e16c5cb8293dcbc76015edfd91c4bdafb93f5eea0d0a69"
+    },
+    {
+      "name": "HotMain0038",
+      "file": "HotMain0038.lean",
+      "sha256_lf": "0af25b9ab7a019dc067feaea28e830cd97f574611fb789712877d4ff825e5e9b"
+    },
+    {
+      "name": "HotMain0037",
+      "file": "HotMain0037.lean",
+      "sha256_lf": "798ce68bc01305af66bf4a590dff89af37c222655ca44c7c2ab1d9c8e845b7e5"
+    },
+    {
+      "name": "HotMain0050",
+      "file": "HotMain0050.lean",
+      "sha256_lf": "9c0b630c64efb49b5ce9785c529b3f03a25178b5e8d82fbfa51ba2d857f847b9"
+    },
+    {
+      "name": "HotMain0021",
+      "file": "HotMain0021.lean",
+      "sha256_lf": "fa73b3dfd8868f99d5a3b016ff95ae81f8f3095600be5cffc74162f71f809d34"
+    },
+    {
+      "name": "HotMain0039",
+      "file": "HotMain0039.lean",
+      "sha256_lf": "15ac286661c0f307bb693a350e53f340b807c083fd0e0556bffa1e103d324af0"
+    },
+    {
+      "name": "HotMain0022",
+      "file": "HotMain0022.lean",
+      "sha256_lf": "460ebe70143c8fca234fc69fd1e5baea0e882de8935c678aec760cee52e794d8"
+    },
+    {
+      "name": "HotMain0023",
+      "file": "HotMain0023.lean",
+      "sha256_lf": "08d54d77f5275c2ed59268ded22b6ec1e21ffd3c6494424bb501e55ebec5737d"
+    },
+    {
+      "name": "HotMain0040",
+      "file": "HotMain0040.lean",
+      "sha256_lf": "507d09b680fa2b307bc6eaf04506d6c33ffdb63dfc8d0e80d4db1481c8082986"
+    },
+    {
+      "name": "HotMain0051",
+      "file": "HotMain0051.lean",
+      "sha256_lf": "14618f78e73df8f1688d62b1a6cf475408a1017265784eecf6049d72f237178d"
+    },
+    {
+      "name": "HotMain0012",
+      "file": "HotMain0012.lean",
+      "sha256_lf": "06684b130d2ad7fb2553419cf34c77298bc08aa1e4cb27725c17104986402e1f"
+    },
+    {
+      "name": "HotMain0013",
+      "file": "HotMain0013.lean",
+      "sha256_lf": "a060e158feac0452f4d95a01dfcb8211ef29fc39efed7ae79c3e09a94e4d2925"
+    },
+    {
+      "name": "HotMain0035",
+      "file": "HotMain0035.lean",
+      "sha256_lf": "dd91883b6329ff50a696d2e42cc07a792337779ed7b0b82bc3559904c503c7c2"
+    },
+    {
+      "name": "HotMain0049",
+      "file": "HotMain0049.lean",
+      "sha256_lf": "9424ac26afd065224f2a4730f48bcdce30429a2124e7502daefaa1c07e655124"
+    },
+    {
+      "name": "HotMain0059",
+      "file": "HotMain0059.lean",
+      "sha256_lf": "ed6ccba07d2a48962868ffd49443cc40af2b1b94758cc1523c8c71b127144af8"
+    },
+    {
+      "name": "HotMain0011",
+      "file": "HotMain0011.lean",
+      "sha256_lf": "61753d005c4ac0b2e45c48d0a2cfbe10cfe404eabbacbb5f6a1272ee988a4022"
+    },
+    {
+      "name": "HotMain0010",
+      "file": "HotMain0010.lean",
+      "sha256_lf": "32347f0332dbc066b673fad78291cf20019fb4324878d4e7f09de918dd212456"
+    },
+    {
+      "name": "HotMain0034",
+      "file": "HotMain0034.lean",
+      "sha256_lf": "33105ab55fd22e87b8fb6e1b7834e3e83a190a809be31ec645a19eefe80b7b7f"
+    },
+    {
+      "name": "HotMain0048",
+      "file": "HotMain0048.lean",
+      "sha256_lf": "ecacff9eb0d179bfc1bb9eda84af89c024b08bb272d90d9c06495ea4cb75ed60"
+    },
+    {
+      "name": "HotMain0009",
+      "file": "HotMain0009.lean",
+      "sha256_lf": "8bf16a572fd7adb128ff2b3a1d7f28b6467dec6d256a8dc408f0b88cfaabe4e8"
+    },
+    {
+      "name": "HotMain0033",
+      "file": "HotMain0033.lean",
+      "sha256_lf": "b95557610c29fc70c99d366ccc6ee94da58d9f3fb443e32df564101ba9c17556"
+    },
+    {
+      "name": "HotMain0047",
+      "file": "HotMain0047.lean",
+      "sha256_lf": "da26556fbce266a68ff90fa271dbaae0b0e26cbd165f65ce85757c435250935b"
+    },
+    {
+      "name": "HotMain0057",
+      "file": "HotMain0057.lean",
+      "sha256_lf": "469240eebc7c6a4282384ad1aafae4cc71e66ed326ce91ae05c356c8f36b484a"
+    },
+    {
+      "name": "HotMain0058",
+      "file": "HotMain0058.lean",
+      "sha256_lf": "650f695b7a0d97e2b157fba852e45c0bda4d474ce4fc9ffe8b42702684ec466d"
+    },
+    {
+      "name": "HotMain0065",
+      "file": "HotMain0065.lean",
+      "sha256_lf": "a9af3fdf791b5bae12431ae75b76def5d598480811d4d675c15f2787c496371a"
+    },
+    {
+      "name": "HotMain0024",
+      "file": "HotMain0024.lean",
+      "sha256_lf": "18447c0c30d86c914e28b2473d4ea48db588bb97e0fcf6e07fdba687f1333ad3"
+    },
+    {
+      "name": "HotMain0041",
+      "file": "HotMain0041.lean",
+      "sha256_lf": "f20b493519fcf1c8f428d9e14375caeea2cb0384750413c80ae16ec033cc1250"
+    },
+    {
+      "name": "HotMain0052",
+      "file": "HotMain0052.lean",
+      "sha256_lf": "86b4f4c0ce7641993120c9506f1ea678c7f42d649f32d4be14d8b6f69a2d30a6"
+    },
+    {
+      "name": "HotMain0060",
+      "file": "HotMain0060.lean",
+      "sha256_lf": "f8f66c6045e4b8c18b49cb5a7c845c054a26e916eea5d717f507f883ce2ed716"
+    },
+    {
+      "name": "HotMain0066",
+      "file": "HotMain0066.lean",
+      "sha256_lf": "2ce6946334067764484d2942998b3a184b026e37fb202e1adab4397d1d6ac1d9"
+    },
+    {
+      "name": "HotMain0071",
+      "file": "HotMain0071.lean",
+      "sha256_lf": "ef5e5edf2000dcc80e77f4c6125388301ee4193626c8f7c215227364a3e1761b"
+    },
+    {
+      "name": "HotMain0055",
+      "file": "HotMain0055.lean",
+      "sha256_lf": "87ab321d6087b549eb2c156c8072082864c3bc6ed2249ba0c963485db3a2496c"
+    },
+    {
+      "name": "HotMain0056",
+      "file": "HotMain0056.lean",
+      "sha256_lf": "0505285c6d2ec1d1f24529aa2e8651929466b1990ae14297cc9b963067233194"
+    },
+    {
+      "name": "HotMain0063",
+      "file": "HotMain0063.lean",
+      "sha256_lf": "660f1848c9551b597f2dbae6441b1ce8cd833ea4915a2565ed8bc4bec15f9497"
+    },
+    {
+      "name": "HotMain0064",
+      "file": "HotMain0064.lean",
+      "sha256_lf": "7cdcda1bc86ad2383420896a7a231f5432181e55f6a188e4115b33f7e6802bce"
+    },
+    {
+      "name": "HotMain0069",
+      "file": "HotMain0069.lean",
+      "sha256_lf": "b90751560ccff0765b86d48cfedac2ddecc625379234f6af849c32fd1e0a4b05"
+    },
+    {
+      "name": "HotMain0070",
+      "file": "HotMain0070.lean",
+      "sha256_lf": "f5f14cd875b3893f35dc11518ca3d993abefb51a1d8e9bed87c27c61a58f87f7"
+    },
+    {
+      "name": "HotMain0074",
+      "file": "HotMain0074.lean",
+      "sha256_lf": "f6be217e27f60e8a22e9f5e4f75ad71202e6ef778bcef6d4c606f18ef5364f77"
+    },
+    {
+      "name": "HotMain0075",
+      "file": "HotMain0075.lean",
+      "sha256_lf": "cdaf989b034734da5fb39cc664c8f9bf1900ab9fc9b53f46fb9fa7092ac19daf"
+    },
+    {
+      "name": "HotMain0025",
+      "file": "HotMain0025.lean",
+      "sha256_lf": "b291d83543bd490457bf96f37468b6510bb0d6c07f298f00996a5090f740cbfd"
+    },
+    {
+      "name": "HotMain0026",
+      "file": "HotMain0026.lean",
+      "sha256_lf": "c6355f47ea2bff9e1799cd9e2ba27a9a027de9f1e677899d3bc120d188fad3a4"
+    },
+    {
+      "name": "HotMain0042",
+      "file": "HotMain0042.lean",
+      "sha256_lf": "026c9c049166619ee0af3c2edbeb9ff2818ed4bb2650ce7d3600a1e40fb60a3f"
+    },
+    {
+      "name": "HotMain0053",
+      "file": "HotMain0053.lean",
+      "sha256_lf": "ad9a3076ae2a24552257981dee22a9dca081ccac80765fd79c6382c234606731"
+    },
+    {
+      "name": "HotMain0061",
+      "file": "HotMain0061.lean",
+      "sha256_lf": "9f4a50a77b8ab0e4781f51eab2eb1c8abbc611b54768e708f1e74574763d7159"
+    },
+    {
+      "name": "HotMain0043",
+      "file": "HotMain0043.lean",
+      "sha256_lf": "4f7d83eaff9f999d6cef680ab69a7270d6654f60f40791120a63d69d49e14b9d"
+    },
+    {
+      "name": "HotMain0054",
+      "file": "HotMain0054.lean",
+      "sha256_lf": "1c1a36d47cb11d6fb223517c6811d7acd778b6e5e6550634886dfed161f79223"
+    },
+    {
+      "name": "HotMain0062",
+      "file": "HotMain0062.lean",
+      "sha256_lf": "9a965643687369eaec7e1d5fdf6256e3d21bf6d28a44b77903c9c0429d694429"
+    },
+    {
+      "name": "HotMain0067",
+      "file": "HotMain0067.lean",
+      "sha256_lf": "3c258f419a89871c6dac1a86195fe8a6ef8d032ee521525e14f6a54b27ba415c"
+    },
+    {
+      "name": "HotMain0068",
+      "file": "HotMain0068.lean",
+      "sha256_lf": "4793921271b0b3e2255d24c783619d20b523efdce57f32f165de542a3e1e559b"
+    },
+    {
+      "name": "HotMain0072",
+      "file": "HotMain0072.lean",
+      "sha256_lf": "093055db66a3858abc37a5e8606747e0ad1993fe434ea04567f048228da24ac8"
+    },
+    {
+      "name": "HotMain0076",
+      "file": "HotMain0076.lean",
+      "sha256_lf": "85bb1c47399c6f78e2e51c4dfd98c4c7b111bcd0dd674ea2ab0e183b24a5e1a6"
+    },
+    {
+      "name": "HotMain0079",
+      "file": "HotMain0079.lean",
+      "sha256_lf": "64b738849409382f86a531e423e4473bd860db6fe5f282a533d47209ccf984ff"
+    },
+    {
+      "name": "HotMain0078",
+      "file": "HotMain0078.lean",
+      "sha256_lf": "3817addc3ccd48fb141241ae85b3fb025fcd04aef490a86e37c351b737b938dc"
+    },
+    {
+      "name": "HotMain0081",
+      "file": "HotMain0081.lean",
+      "sha256_lf": "52074992eb10356d65ca5ad7e20e13e882ce530b3a30c004a16428cfe2ded8e4"
+    },
+    {
+      "name": "HotMain0073",
+      "file": "HotMain0073.lean",
+      "sha256_lf": "fe9a4c0db14414a2a726068489a144eae82fe04701de12d05609d2428d1e903e"
+    },
+    {
+      "name": "HotMain0077",
+      "file": "HotMain0077.lean",
+      "sha256_lf": "474456ee7df814b5d81d520f1ff6c2718285bd79b1e6c811fa5bdfc9f3571b3f"
+    },
+    {
+      "name": "HotMain0080",
+      "file": "HotMain0080.lean",
+      "sha256_lf": "78af7aef928e9cf159ff1a00429f8ff102edabc51a1ddff5f17693f2c75877f2"
+    },
+    {
+      "name": "HotMain0082",
+      "file": "HotMain0082.lean",
+      "sha256_lf": "482eccc97798de186246d314def3f6bee82327c9dc154871674d906171c4dcb1"
+    },
+    {
+      "name": "HotMain0084",
+      "file": "HotMain0084.lean",
+      "sha256_lf": "992b2a58541012a2d4658784f7de79c5c8886d09fe95fea9c71aec685a5e4a24"
+    },
+    {
+      "name": "HotMain0083",
+      "file": "HotMain0083.lean",
+      "sha256_lf": "d5a219ef73d86a046ef99748a6a352298fddd2fca07c7a33688652fc2845f372"
+    },
+    {
+      "name": "HotMain0085",
+      "file": "HotMain0085.lean",
+      "sha256_lf": "5a9000b1d127d752e53e6d72a394bc8e215855558f32c74e31b376b67ec530d9"
+    },
+    {
+      "name": "HotMain0086",
+      "file": "HotMain0086.lean",
+      "sha256_lf": "afc5df2b8f53a99dbc5e6006aa1f6ba2914d655576f35ff90d1cfc105c6a7057"
+    },
+    {
+      "name": "HotMain0087",
+      "file": "HotMain0087.lean",
+      "sha256_lf": "908a012ea5713f7385cc181e34871e91b6b733c143c4a7cc2a455bd83c8559f9"
+    },
+    {
+      "name": "HotMain0088",
+      "file": "HotMain0088.lean",
+      "sha256_lf": "2158ed53e22800fd79696d81beee9042e3c0a01ad1ac08f77454ff9a5260366e"
+    },
+    {
+      "name": "HotMain0089",
+      "file": "HotMain0089.lean",
+      "sha256_lf": "88dbbf21810eb9f7c69e4b27e6da54257166a3b8c2c52db65d55ec64cbb9b4ea"
+    },
+    {
+      "name": "HotMain0090",
+      "file": "HotMain0090.lean",
+      "sha256_lf": "db814656ee1ac3f8c815cb660c44c103195ca713dfb5d9870f00b0a08c1e882f"
+    },
+    {
+      "name": "HotMain0091",
+      "file": "HotMain0091.lean",
+      "sha256_lf": "feb578e5aea5d041f21f81f908915bc01cf38c1ed87e1f694fe4133de34f92f6"
+    },
+    {
+      "name": "HotMain0092",
+      "file": "HotMain0092.lean",
+      "sha256_lf": "b20949c969270249df56c827818e72e6992e95869d8e402ce5dfdb8f4e137f1a"
+    },
+    {
+      "name": "HotMain0093",
+      "file": "HotMain0093.lean",
+      "sha256_lf": "40080f15324353da7d776aa15397bb151c2974a1d99699c239e0aa0430fcb856"
+    },
+    {
+      "name": "HotMain0094",
+      "file": "HotMain0094.lean",
+      "sha256_lf": "a089948a30039a9a4be55c2cefbbaf295e831db36064a427bba1260d9d3aab69"
+    },
+    {
+      "name": "HotMain0095",
+      "file": "HotMain0095.lean",
+      "sha256_lf": "eb754ba3ce22032fd7fcb7170c22962eca551126f6138722da8d11cf9783b194"
+    },
+    {
+      "name": "HotMain0096",
+      "file": "HotMain0096.lean",
+      "sha256_lf": "83b06a55b592d44d4d555f139bb4883bbb5ab2c5887a00ae5d8cda1f722e4c8a"
+    },
+    {
+      "name": "HotMain0097",
+      "file": "HotMain0097.lean",
+      "sha256_lf": "d7379baf6cd2ea85b8f49b728136f943d2cbb1df834218d60e1c0c2dbfe5729a"
+    },
+    {
+      "name": "HotMain0098",
+      "file": "HotMain0098.lean",
+      "sha256_lf": "34ef905421de10df340605d9c306574cd561d964ecfadabff8c102f3af8f0830"
+    },
+    {
+      "name": "HotMain0099",
+      "file": "HotMain0099.lean",
+      "sha256_lf": "8ec3cc1049d6c330adde9e6eb83cbc1e65fce986b14057b4950f48b0064d67b9"
+    },
+    {
+      "name": "HotMain0100",
+      "file": "HotMain0100.lean",
+      "sha256_lf": "b7b696d6b0ec420efd27e2e23e7cff37a01d26c2106fded0a3f221fcbc1c49cc"
+    },
+    {
+      "name": "HotMain0101",
+      "file": "HotMain0101.lean",
+      "sha256_lf": "be36e6d1c5562e0d30ba0e433c6a022c1ef7cceeacae35f50486d5ce5e3e46d2"
+    },
+    {
+      "name": "HotMain0102",
+      "file": "HotMain0102.lean",
+      "sha256_lf": "9c1afc9db8777eef2aa9f2cd521ccd8190d16f0cc1c32aee71b6a9795590288a"
+    },
+    {
+      "name": "HotMain0103",
+      "file": "HotMain0103.lean",
+      "sha256_lf": "5fc50a12a815b6da2c748eda8242f5e9c733b3db011a9333dd5119c3aaa6b888"
+    },
+    {
+      "name": "HotMain0104",
+      "file": "HotMain0104.lean",
+      "sha256_lf": "1c8a5770c16102c2512e0c21af247ae3e8be6f28291d395d4f1cbe59feba2331"
+    },
+    {
+      "name": "HotMain0105",
+      "file": "HotMain0105.lean",
+      "sha256_lf": "43b01cb9984d61a457b6480ee57072636ab2b2e72efa423b74b139c4bc12f882"
+    },
+    {
+      "name": "HotMain0106",
+      "file": "HotMain0106.lean",
+      "sha256_lf": "b1c73042ca692fe366ef81e9ee9364b90545e7324d57b04c1bdbf766020916bf"
+    },
+    {
+      "name": "HotMain0107",
+      "file": "HotMain0107.lean",
+      "sha256_lf": "e454f77898824fa641ca157a6c7233793122602f3c8202d7b8cc67a261052155"
+    },
+    {
+      "name": "ExactAudit",
+      "file": "ExactAudit.lean",
+      "sha256_lf": "0f6fbc47a904eedb8102eef630d74eecea71d39ed8d92219bd22c40395c8f6d3"
+    }
+  ]
+}
