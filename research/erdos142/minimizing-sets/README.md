@@ -25,3 +25,10 @@ lean -DwarningAsError=true -o Albert142.olean Albert142.lean
 ~~~
 
 The last module prints the axiom reports for the triple bound, the independent fraction, and the equivalence of the two branches to the size bound.
+## The remaining estimate
+
+Independent.lean shows that the size of every minimizing S lies between the largest size of a three-term-progression-free subset of A and 1166 times that size. Consequently the two branches together are equivalent to a single estimate on A alone. In the notation of the PR, the estimate is |A|³ ≤ K N (addRothNumber A)².
+
+Boundary.lean shows that a shorter interval close to saturating the flatness inequality suffices if it contains only linearly many triples relative to its length. CoreGrowthBarrier.lean gives examples satisfying all the numerical hypotheses for which every interval up to any fixed length contains at most one point, yet every core is too small. These examples contain long arithmetic progressions. Using four-term-progression-freeness on larger scales remains an option.
+
+Compile these three modules after Albert142 using the same command form.
